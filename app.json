@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "VENSUS",
+    "slug": "vensus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090A10"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.vensus.app",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "VENSUS использует фото для аватара профиля."
+      }
+    },
+    "android": {
+      "package": "com.vensus.app",
+      "permissions": [
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-image-picker",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
